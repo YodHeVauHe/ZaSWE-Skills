@@ -78,5 +78,5 @@
 - [x] Search repository output for the prohibited section-sign character; ensure none appear.
 - [x] Review complete Git diff and status.
 - [x] Verify effective `git config user.name` and `git config user.email`, repo-local `user.*`, and `gh api user --jq .login` all match YodHeVauHe before commit and again before push.
-- [ ] Create the GitHub repository under YodHeVauHe, commit using the required message structure, and push.
-- [ ] Verify the pushed commit author through GitHub API and report repository URL, commit, and checks.
+- [x] Create the GitHub repository under YodHeVauHe, commit using the required message structure, and push.
+- [x] Verify the pushed commit author through GitHub API and report repository URL, commit, and checks.
