@@ -33,9 +33,9 @@ For a new project, provide a minimal working vertical slice and a repeatable ver
 
 ## Issue-to-PR operating model
 
-Connect the project to the `issues-to-pr` skill and its required Superpowers workflows. The setup should state that each issue gets its own branch and PR, branches start from the default branch, and PR descriptions explain what changed, why, and how it was verified. Review occurs before opening the PR; merging remains a human decision. Returned review feedback follows `pr-review-follow-up` and does not itself authorize edits. Do not create issues or start implementation unless the user asked for that work.
+Connect the project to the `issues-to-pr` skill and its required Superpowers workflows. The setup should state that each issue gets its own branch and PR, branches start from the default branch, branches are named after the issue (XBA uses `issue-N-short-slug`), and PR descriptions explain what changed, why, and how it was verified. Review occurs before opening the PR; `issues-to-pr` stops at the PR and leaves merging to the human. A merge happens only under an authorization the human has given. Returned review feedback follows `pr-review-follow-up`, which defines when a merge is authorized and does not by itself authorize edits. Do not create issues or start implementation unless the user asked for that work.
 
-Use the installed workflow skills as written. At minimum, preserve their brainstorming, planning, test-driven implementation, code review, and branch finishing gates. Do not summarize them into a shortcut or claim they ran during project setup.
+Use the installed workflow skills as written. Before relying on them, confirm the Superpowers skills are installed where the agent loads them; see [runtime detection](../issues-to-pr/references/runtime-detection.md). At minimum, preserve their brainstorming, planning, test-driven implementation, code review, and branch finishing gates. Do not summarize them into a shortcut or claim they ran during project setup.
 
 ## XBA reference: what to reuse
 

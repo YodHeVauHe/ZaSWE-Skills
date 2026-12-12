@@ -7118,7 +7118,7 @@ function lib() {
       // a dealt statement moment's own section is type by design (once, never beside another picture-less section: sections.md).
       // A statement hero is dealt (deal.mjs --hero statement: a tech or gaming page with no art, a product's short page) and is
       // type on its ground by design, on any page; a statement section (the statement a text moment is dealt with) likewise.
-      // The short page's one section holds the offer and the visit as ruled text, with no picture on purpose (sections.md section4,
+      // The short page's one section holds the offer and the visit as ruled text, with no picture on purpose (sections.md section 4,
       // the short page): on a page marked data-page-mode="short" only the hero is judged for a visual.
       // The word and editorial heroes are type-led the same way (heroes.json: dealt to briefs without a strong photograph).
       // (the hero classes count on the first section only: on a later section they excuse nothing)

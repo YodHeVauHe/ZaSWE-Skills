@@ -40,7 +40,7 @@ reader's job.
 
 ## How to read it
 
-Start with `report.md` section1–2, then section7 (involvement) and the evidence lines
+Start with `report.md` section 1–2, then section 7 (involvement) and the evidence lines
 it cites, then the matching turns in `transcripts/`. `path:line` references
 point at the original files on the reporter's machine; the same line
 numbers are preserved in the condensed transcripts as `[L<n>]` markers.

@@ -5,7 +5,7 @@ Source repository: https://github.com/NzeNdiWamanyi/xba
 Reviewed project evidence:
 
 - `docs/development.md` lists Rust and Node prerequisites, backend and frontend commands, environment variables, persistence conventions, and repository layout.
-- `.github/workflows/ci.yml` runs Rust formatting, release build, Clippy, and tests, plus frontend install, tests, typecheck, and build.
+- `.github/workflows/ci.yml` runs three jobs: Rust formatting, release build, Clippy, and tests; frontend install, tests, typecheck, and build; and Deno checks and tests in `supabase/functions`.
 - `README.md` links product requirements, development commands, and the milestone tracking issue.
 - Recent history uses issue-specific work and commit subjects that reference issue 5.
 

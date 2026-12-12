@@ -74,9 +74,9 @@
 **Files:**
 - Repository-wide review; no new files expected.
 
-- [ ] Check YAML frontmatter, skill names/descriptions, line limits, and internal references.
-- [ ] Search repository output for the prohibited section-sign character; ensure none appear.
-- [ ] Review complete Git diff and status.
-- [ ] Verify effective `git config user.name` and `git config user.email`, repo-local `user.*`, and `gh api user --jq .login` all match YodHeVauHe before commit and again before push.
+- [x] Check YAML frontmatter, skill names/descriptions, line limits, and internal references.
+- [x] Search repository output for the prohibited section-sign character; ensure none appear.
+- [x] Review complete Git diff and status.
+- [x] Verify effective `git config user.name` and `git config user.email`, repo-local `user.*`, and `gh api user --jq .login` all match YodHeVauHe before commit and again before push.
 - [ ] Create the GitHub repository under YodHeVauHe, commit using the required message structure, and push.
 - [ ] Verify the pushed commit author through GitHub API and report repository URL, commit, and checks.

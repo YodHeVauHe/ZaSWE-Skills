@@ -45,7 +45,7 @@ Create a todo per step. Steps 5–7 run only on their stated condition.
    it to the workspace, show it, and give the path. Check what cited content
    actually proves and preserve the supporting case; a symlink alias is not a
    redundant copy.
-5. **GitHub issues** — when report section7 says possible or likely, or your
+5. **GitHub issues** — when report section 7 says possible or likely, or your
    partner asks. Search open and closed issues for the symptoms per
    `references/github-issues.md`. Show matches and suggest adding the
    report to the closest. If none match, fill `templates/issue.md`, write
@@ -67,7 +67,7 @@ Create a todo per step. Steps 5–7 run only on their stated condition.
 7. **Similar sessions** — when asked. Turn confirmed findings into a
    signature, list candidates by mtime and size, find marker line numbers,
    dispatch `prompts/similar-session.md` per candidate in parallel, and
-   append report section9.
+   append report section 9.
 
 ## Quick reference
 
@@ -93,7 +93,7 @@ yourself in step 3 and which findings to lead with in the verdict.
 - **Human prompts only.** Hook output, system reminders, and tool results
   are not your partner's words. In a subagent transcript, "user" is the
   parent agent.
-- **No superpowers diagnosis.** Report section7 states involvement and stops.
+- **No superpowers diagnosis.** Report section 7 states involvement and stops.
   Never name a defect in a skill or propose a change. Your partner
   pressing for a fix does not waive this; point at the issue step and
   mention that a bundle is available on request. No advice to your
