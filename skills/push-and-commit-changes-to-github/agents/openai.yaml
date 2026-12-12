@@ -1,0 +1,4 @@
+interface:
+  display_name: "Push and Commit Changes to GitHub"
+  short_description: "Commit and push descriptive changes."
+  default_prompt: "Push and commit changes to GitHub with a message that describes the actual changes."
